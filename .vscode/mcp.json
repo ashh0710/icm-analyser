@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "icm-mcp-prod": {
+      "url": "https://icm-mcp-prod.azure-api.net/v1/",
+      "type": "http"
+    }
+  }
+}

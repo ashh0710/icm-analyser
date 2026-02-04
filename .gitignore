@@ -1,0 +1,20 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor folders
+.idea/
+*.swp
+*.swo
+*.suo
+*.user
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build outputs
+bin/
+obj/
